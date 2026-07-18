@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+sensors.db
+.git/
+.gitignore
+.idea/
+.env
+*.md
+all_readings.json

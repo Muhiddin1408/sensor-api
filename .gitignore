@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# Baza fayllari (lokal SQLite)
+*.db
+sensors.db
+
+# Env sirlari
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Vaqtinchalik fayllar
+all_readings.json
